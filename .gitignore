@@ -1,0 +1,11 @@
+# Manim generated output
+media/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db

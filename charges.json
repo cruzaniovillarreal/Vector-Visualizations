@@ -1,0 +1,22 @@
+{
+  "charges": [
+    {"id": "q1", "q": 1e-6, "x": -2.0, "y": 0.0},
+    {"id": "q2", "q": -1e-6, "x": 2.0, "y": 0.0}
+  ],
+  "display": {
+    "field_vectors": true,
+    "field_lines": true,
+    "force_vectors": true,
+    "charge_labels": true,
+    "grid_spacing": 0.75,
+    "arrow_scale": 0.5,
+    "n_field_lines": 12
+  },
+  "scene": {
+    "auto_scale": true,
+    "padding": 2.0,
+    "frame_width": null,
+    "show_grid": true,
+    "grid_step": 1
+  }
+}
